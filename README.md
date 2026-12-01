@@ -39,6 +39,10 @@ Verificação desta inclusão: cinco exemplos conferidos (intervalos de letras e
 Foram conferidos seis casos de exemplo destas três funções, incluindo lista vazia em `freqNome`, aluno não localizado e disciplina sem registros. Os arquivos repetidos enviados com `(1)` eram idênticos às versões existentes e não foram duplicados.
 
 
+## Créditos
+
+Maria Fernanda Ito, com colaboração de Thiago.
+
 ---
 
 <div align="center">
