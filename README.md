@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/portfolio-banner.svg" width="100%" alt="Estudos de Python — Lógica, listas e manipulação de strings" />
+<img src="assets/project-showcase.svg" width="100%" alt="Estudos de Python — Lógica, listas e manipulação de strings" />
 
 <img src="https://img.shields.io/badge/Projeto-COTUCA-53658F?style=for-the-badge" alt="Projeto acadêmico"/>
 
@@ -8,7 +8,7 @@
 
 </div>
 
-## Visão geral
+## ✦ Sobre o projeto
 
 Coleção de exercícios desenvolvidos durante o curso técnico no COTUCA. Cada arquivo registra um conteúdo praticado em aula, com suas condições de entrada e limitações.
 
